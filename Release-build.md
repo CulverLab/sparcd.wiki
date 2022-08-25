@@ -9,3 +9,5 @@
     ```
 4. Go to [Actions](https://github.com/CulverLab/sparcd/actions) and ensure that build succeeds
 5. Download the JAR files and test that they work
+
+(TODO: Add instructions for doing the above steps with a GitHub Codespace)
